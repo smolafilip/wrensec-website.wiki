@@ -30,7 +30,7 @@ $ git checkout -b feature/my-awesome-improvement
 
 2. Make and Commit Changes
 
-Edit the source and commit the changes you make in logical chunks (see Commit Guidelines).
+Edit the source and commit the changes you make in logical chunks (see Commit Guidelines). Please include tests where possible.
 
 3. Push to Fork
 
@@ -60,16 +60,18 @@ For further recommendations, see [Pro Git Commit Guidelines](https://git-scm.com
 
 The following guidelines can increase the likelihood that your pull request will get accepted:
 
- * Work on topic branches.
- * Follow the commit guidelines.
- * Keep the patches on topic, focused, and atomic.
- * Try to avoid unnecessary formatting and clean-up where reasonable.
- 
+* Work on topic branches.
+* Follow the commit guidelines.
+* Keep the patches on topic, focused, and atomic.
+* Try to avoid unnecessary formatting and clean-up where reasonable.
+
 A pull request should contain the following:
 
- * At least one commit (all of which should follow the Commit Guidelines)
- * Title that summarises the issue
- * Description that briefly summarises the changes
+* At least one commit (all of which should follow the Commit Guidelines)
+* Title that summarises the issue
+* Description that briefly summarises the changes
+
+After submitting a pull request, you should get a response within the next 7 days. If you do no, don't hesitate to ping the therad.
 
 ***
 # Credits
