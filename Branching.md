@@ -1,9 +1,20 @@
 # Branching
 
-The branching follows the [GitLab scheme](https://about.gitlab.com/2014/09/29/gitlab-flow/). That is, three types of branches: master, maintenance, and feature.
+The branching follows the [GitLab scheme](https://about.gitlab.com/2014/09/29/gitlab-flow/). There are four types of branches: `master`, `release/___`, `legacy/___`, and `feature/___`.
 
-The maintenance branches contain the stable minor versions of the project. They are based on the `master` branch and after the branching point, only serious bug fixes are applied.
+## Release Branches
+* Contain the stable minor versions of the project.
+* Based on the `master` branch.
+* After the branching point, only serious bug fixes are applied.
+* Names are `release/<major>.<minor>.x`.
+* Patch versions on these branches are handled with tags.
 
-The feature branches get first merged into the `master` branch, and then cherry-picked into the maintenance branches if required (while increasing the patch version). This ensures that the feature is always in master and the same bug will not be encountered again down the line.
+## Legacy Branches
+* Branches that are considered worth keeping in their state from the original code.
 
-The versioning follows the standard Maven versioning scheme, starting one version up from where Forgerock left off.
+## Feature Branches
+* First merged into the `master` branch.
+* Then get cherry-picked into the maintenance branches if required (while increasing the patch version).
+
+## Versioning
+* Follows the standard Maven versioning scheme, starting one version up from where Forgerock left off.
