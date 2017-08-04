@@ -59,6 +59,8 @@ Please read the [Contributor Guidelines](CONTRIBUTING.md) for details on the pro
 
 Please read also the [Code of Conduct](https://github.com/smolafilip/wrensec-website/wiki/Code-of-Conduct) for details on our code of conduct.
 
+Please read the [Roadmap](ROADMAP.md) for details on the planned features and tasks.
+
 ## Versioning
 
 We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/wrensecurity/(repository)/tags). 
