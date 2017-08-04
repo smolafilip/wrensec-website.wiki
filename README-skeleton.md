@@ -4,7 +4,7 @@
 
 ForgeRock no longer releases any of the most recent versions of their software under an open-source license. ForgeRock’s “Community Edition” versions are much older versions then their commercial offerings. Join our community for the latest and greatest.
 
-See [Wren Security](wrensecurity.org) for more information.
+See [Wren Security](http://wrensecurity.org) for more information.
 
 ## Getting Started
 
